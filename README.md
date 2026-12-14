@@ -17,6 +17,12 @@ A FastAPI service that predicts an individual's **insurance premium category** (
 - **Input validation** — Strict type/range validation via Pydantic (e.g. age between 0–120, valid occupation categories)
 - **Dockerized** — Ready to build and run as a container, or deploy to any cloud platform that accepts a Docker image (e.g. AWS EC2, Google Cloud Run)
 
+## Architecture
+
+![Insurance Premium Prediction API architecture](docs/architecture.png)
+
+FastAPI service that validates raw user inputs, engineers features and serves a scikit-learn classifier.
+
 ## Project Structure
 
 ```
