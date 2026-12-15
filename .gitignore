@@ -1,1 +1,7 @@
-myenv
+myenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.env
